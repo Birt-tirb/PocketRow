@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Pocket Row
+## Notes: Three favorite item shortcuts in the Combined Backpack.
+## Version: 0.1.1
+## IconTexture: Interface\Icons\INV_Misc_Bag_08
+## SavedVariablesPerCharacter: PocketRowDB
+
+Layout.lua
+PocketRow.lua
